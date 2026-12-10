@@ -1,6 +1,6 @@
 # Movie Database: PostgreSQL Design and Query Tuning
 
-A PostgreSQL 16 database built from MovieLens ratings and IMDb movie and cast data. It holds about 25 million ratings from 162,541 users on 62,140 movies. We wrote a set of analytical queries against it and timed them before and after adding indexes.
+A PostgreSQL 16 database built from MovieLens ratings and IMDb movie and cast data. It holds about 25 million ratings from 162,541 users on 62,294 movies. We wrote a set of analytical queries against it and timed them before and after adding indexes.
 
 Group project for CIS 556.
 
