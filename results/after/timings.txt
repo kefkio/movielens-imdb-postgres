@@ -1,0 +1,64 @@
+Timings after 
+Q1 
+Time: 13330.518 ms (00:13.331)
+Time: 4796.103 ms (00:04.796)
+Time: 3945.051 ms (00:03.945)
+Time: 4642.670 ms (00:04.643)
+Time: 4405.032 ms (00:04.405)
+Time: 4408.150 ms (00:04.408)
+Q2 
+Time: 126.240 ms
+Time: 3.305 ms
+Time: 3.040 ms
+Time: 2.497 ms
+Time: 2.603 ms
+Time: 2.666 ms
+Q3 
+Time: 2152.709 ms (00:02.153)
+Time: 578.365 ms
+Time: 464.162 ms
+Time: 437.418 ms
+Time: 469.133 ms
+Time: 724.868 ms
+Q4a 
+Time: 5039.273 ms (00:05.039)
+Time: 4926.279 ms (00:04.926)
+Time: 4764.194 ms (00:04.764)
+Time: 4493.499 ms (00:04.493)
+Time: 5276.720 ms (00:05.277)
+Time: 4737.038 ms (00:04.737)
+Q4b 
+Time: 5332.791 ms (00:05.333)
+Time: 5029.611 ms (00:05.030)
+Time: 5165.658 ms (00:05.166)
+Time: 4388.695 ms (00:04.389)
+Time: 5002.219 ms (00:05.002)
+Time: 4587.397 ms (00:04.587)
+Q5 
+Time: 94.399 ms
+Time: 21.924 ms
+Time: 18.414 ms
+Time: 22.429 ms
+Time: 20.941 ms
+Time: 18.845 ms
+Q6_Nolan 
+Time: 26.810 ms
+Time: 2.917 ms
+Time: 3.134 ms
+Time: 3.129 ms
+Time: 2.982 ms
+Time: 4.216 ms
+Q6_Hanks 
+Time: 38.000 ms
+Time: 3.826 ms
+Time: 4.053 ms
+Time: 3.820 ms
+Time: 4.117 ms
+Time: 4.211 ms
+Q7 
+Time: 3836.861 ms (00:03.837)
+Time: 3585.744 ms (00:03.586)
+Time: 3814.448 ms (00:03.814)
+Time: 3642.319 ms (00:03.642)
+Time: 3860.669 ms (00:03.861)
+Time: 3988.567 ms (00:03.989)

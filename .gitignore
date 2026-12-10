@@ -1,0 +1,10 @@
+data/
+.env
+.vscode/
+.venv/
+*.zip
+tables/
+# stray files created by the SQLTools extension
+command:*
+vscode:*
+explore.sql

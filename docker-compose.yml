@@ -1,0 +1,42 @@
+# CIS 556 Movie Database - shared PostgreSQL environment
+name: cis556-movies
+services:
+  db:
+    image: postgres:16.4
+    container_name: cis556-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cis556_movies
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cis556_local}
+      POSTGRES_DB: moviedb
+      TZ: UTC
+      PGTZ: UTC
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./data:/data:ro
+    shm_size: 1gb
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_buffers=512MB"
+      - "-c"
+      - "work_mem=64MB"
+      - "-c"
+      - "maintenance_work_mem=512MB"
+      - "-c"
+      - "effective_cache_size=1536MB"
+      - "-c"
+      - "max_parallel_workers_per_gather=2"
+      - "-c"
+      - "jit=off"
+      - "-c"
+      - "track_io_timing=on"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cis556_movies -d moviedb"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+volumes:
+  pgdata:
